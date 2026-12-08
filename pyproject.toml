@@ -9,4 +9,6 @@ dependencies = [
     "huggingface_sb3",
     "moviepy",
     "ipykernel",
+    "tqdm",
+    "rich"
 ]
